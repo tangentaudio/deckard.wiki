@@ -2,5 +2,6 @@
 
 # StreamDeck Support for LinuxCNC
 
+## Table of Contents
 
-
+- [Config File](Config-File-Format)
