@@ -42,7 +42,7 @@ Color strings may be a color name (e.g. 'red') or an RGB color (e.g. `#ff0000` f
 - `ActiveLabelColor` = `(string)` - Color of the active label.
 - `InactiveBackground` = `(string)` - Background color when inactive.
 - `ActiveBackground` = `(string)` - Background color when active.
-- `FontSize` = `(int)` - Font size in points.  The font style is currently not adjustable, but will be in the future.
+- `FontSize` = `(int)` - Font size (in pixels?).  The font style is currently not adjustable, but will be in the future.
 
 Example:
 ```
