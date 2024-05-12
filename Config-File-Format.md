@@ -13,15 +13,42 @@ This section controls global settings.
 
 These sections are used to configure the behavior of each key the StreamDeck.  They are indexed from 00 to _num_keys-1_ (e.g. 00-31 on a large StreamDeck), and the index replaces the `##` in the section name (e.g. `[key.00]`).  Note the leading zero for indices < 10, it must be present.
 
+### Key configuration and HAL behavior
+
 - `Type` = `[unused | momentary | toggle | toggle2]` - Behavior of this button.  Only `unused` and `momentary` are supported for now.
 - `PinAlias` = `(string)` - Instead of the HAL pins for this key being identified by the key index number, they can have a unique name set by this option.
 - `EnablePin` = `[True | False]` - Creates a HAL enable pin for this key, which can be used to disable its behavior.  It will be shown as disabled with visual cues.
+
+### Labels
+
 - `InactiveLabel` = `(string)` - Label shown when the *in* state is False.
 - `ActiveLabel` = `(string)` - Label shown when the *in* state is True.
-- `InactiveLabelColor` = `(string)` - Color of the inactive label.  May be a color name or an RGB color (e.g. `#ff0000`).  See [pillow colors](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html) for more info.
+
+Labels may be multi-line using the following syntax (note the tabbing of the second line):
+```
+InactiveLabel = Toggle
+	      	One
+ActiveLabel = TOGGLED
+	      ONE
+```
+
+By default the labels will appear centered in the button.
+
+### Visual Appearance
+
+Color strings may be a color name (e.g. 'red') or an RGB color (e.g. `#ff0000` for red).  See[pillow colors](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html) for more info.
+ 
+- `InactiveLabelColor` = `(string)` - Color of the inactive label.  
 - `ActiveLabelColor` = `(string)` - Color of the active label.
 - `InactiveBackground` = `(string)` - Background color when inactive.
 - `ActiveBackground` = `(string)` - Background color when active.
+- `FontSize` = `(int)` - Font size in points.  The font style is currently not adjustable, but will be in the future.
 
-
-
+Example:
+```
+InactiveBackground = gray
+ActiveBackground = green
+InactiveLabelColor = #000000
+ActiveLabelColor = #ffffff
+FontSize = 20
+```
