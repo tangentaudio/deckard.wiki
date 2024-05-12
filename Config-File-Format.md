@@ -15,7 +15,7 @@ These sections are used to configure the behavior of each key the StreamDeck.  T
 
 ### Key configuration and HAL behavior
 
-- `Type` = `[unused | momentary | toggle | toggle2]` - Behavior of this button.  Only `unused` and `momentary` are supported for now.
+- `Type` = `[unused | momentary | toggle | toggle2]` - Behavior of this button.  Only `unused` and `momentary` are supported for now.  Native toggle types may be supported in the future, as well as other more advanced types of buttons.
 - `PinAlias` = `(string)` - Instead of the HAL pins for this key being identified by the key index number, they can have a unique name set by this option.
 - `EnablePin` = `[True | False]` - Creates a HAL enable pin for this key, which can be used to disable its behavior.  It will be shown as disabled with visual cues.
 
