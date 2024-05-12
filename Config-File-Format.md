@@ -36,7 +36,7 @@ By default the labels will appear centered in the button.
 
 ### Visual Appearance
 
-Color strings may be a color name (e.g. 'red') or an RGB color (e.g. `#ff0000` for red).  See[pillow colors](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html) for more info.
+Color strings may be a color name (e.g. 'red') or an RGB color (e.g. `#ff0000` for red).  See [pillow colors](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html) for more info.
  
 - `InactiveLabelColor` = `(string)` - Color of the inactive label.  
 - `ActiveLabelColor` = `(string)` - Color of the active label.
